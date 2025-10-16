@@ -1,0 +1,46 @@
+
+/* Base controller reset */
+.controller.ds4 {
+    filter: none !important;
+}
+
+/* Main hot pink color for all controller parts */
+.controller.ds4 .triggers,
+.controller.ds4 .bumper,
+.controller.ds4 .touchpad,
+.controller.ds4 .button,
+.controller.ds4 .sticks,
+.controller.ds4 .back,
+.controller.ds4 .front,
+.controller.ds4 .dpad {
+    background-color: #ff1493 !important; /* Hot Pink */
+    border-radius: 8px;
+    border: 2px solid white;
+    box-shadow: 0 0 20px 5px white;
+    animation: glowPulse 2s infinite ease-in-out; /* White pulse animation */
+}
+
+/* Glow gets brighter when a button is pressed */
+.controller.ds4 .pressed {
+    box-shadow: 0 0 40px 10px white !important;
+    transform: scale(1.03);
+    transition: all 0.1s ease-in-out;
+}
+
+/* Smooth transitions for all elements */
+.controller.ds4 * {
+    transition: all 0.25s ease-in-out;
+}
+
+/* White glow pulse animation */
+@keyframes glowPulse {
+    0% {
+        box-shadow: 0 0 15px 3px rgba(255, 255, 255, 0.7);
+    }
+    50% {
+        box-shadow: 0 0 30px 10px rgba(255, 255, 255, 1);
+    }
+    100% {
+        box-shadow: 0 0 15px 3px rgba(255, 255, 255, 0.7);
+    }
+}
